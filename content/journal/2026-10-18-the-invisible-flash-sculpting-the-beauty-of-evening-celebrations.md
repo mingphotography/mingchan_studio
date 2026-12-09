@@ -1,7 +1,7 @@
 ---
 title: The Invisible Flash | Sculpting the Beauty of Evening Celebrations
 date: 2026-10-19T00:00:00.000+08:00
-thumbnail: /images/uploads/img_20261122_064544_820.jpg
+thumbnail: /images/uploads/IMG_20261122_064544_820.jpg
 snippet: Rather than overpowering the warmth of an evening reception, artificial
   light should blend seamlessly into the room—preserving atmosphere, depth, and
   unscripted emotion.
