@@ -1,7 +1,7 @@
 ---
 title: Chromatic Poise | Navigating Complex Ballroom Lighting
 date: 2026-10-23T00:00:00.000+08:00
-thumbnail: /images/uploads/img_20261123_034816_266.jpg
+thumbnail: /images/uploads/IMG_20261123_034816_266.jpg
 snippet: When vivid violet, blue, and crimson washes fill a grand ballroom, the
   art lies in preserving honest skin tones while letting the ambient drama
   breathe.
