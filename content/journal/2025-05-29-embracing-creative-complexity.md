@@ -4,7 +4,7 @@ date: 2025-05-29T20:00:00.000Z
 thumbnail: "/images/uploads/journal/2025-05-29-embracing-creative-complexity/IMG_20261123_042833_635.jpg"
 snippet: "Fine art photography can be simple or complex, depending on the vision and the photographer's control. Choosing complexity carries real risks, yet it is where creative boundaries expand."
 location: "Hong Kong"
-project_type: "Fine Art"
+project_type: "Commercial"
 ---
 
 Fine art photography can be simple or complex. Everything depends on the visual ambition behind the frame and the photographer's ability to command every element on set.
