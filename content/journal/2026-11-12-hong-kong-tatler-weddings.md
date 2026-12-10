@@ -7,7 +7,7 @@ location: "Hong Kong"
 project_type: "Wedding Day"
 ---
 
-Among the weddings that remain etched in memory, the union of Natasha Li and Daniel Browne holds a distinct place—an intimate yet grand two-day celebration that brought family and friends from around the world to Hong Kong, later chronicled in *Hong Kong Tatler Weddings*.
+Among the weddings that remain etched in memory, the union of Natasha Li and Daniel Browne holds a distinct place - an intimate yet grand two-day celebration that brought family and friends from around the world to Hong Kong, later chronicled in *Hong Kong Tatler Weddings*.
 
 ![Love 'Round the World opening spread in Hong Kong Tatler Weddings](/images/uploads/journal/2026-11-12-hong-kong-tatler-weddings/IMG_20261210_111030_889.jpeg "Opening feature spread in Hong Kong Tatler Weddings")
 
