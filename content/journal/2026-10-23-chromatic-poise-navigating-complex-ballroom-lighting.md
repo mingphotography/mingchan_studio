@@ -20,4 +20,4 @@ The craft lies in calibration rather than overpowering the room. By shaping flas
 
 ![Couple walking down the aisle framed by magenta and purple spotlights](/images/uploads/journal/2026-10-23-mixed-lighting-balance/IMG_20261123_034800_385.jpg "Balanced flash and backlight creating dimensional separation in mixed lighting")
 
-When handled with restraint, complex ballroom lighting stops being an obstacle—instead adding depth, tension, and a distinctly cinematic cadence to the frame.
+When handled with restraint, complex ballroom lighting stops being an obstacle-instead adding depth, tension, and a distinctly cinematic cadence to the frame.
