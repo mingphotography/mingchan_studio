@@ -19,7 +19,7 @@ While technical clarity has its place, my own approach to evening documentation 
 > True lighting mastery leaves no trace of itself; it simply allows the room’s natural atmosphere to breathe while sculpting quiet depth across a face.
 
 
-When photographing a wedding banquet, the ambient glow—whether from candlelight, chandeliers, or dim architectural fixtures - is an inseparable part of the memory. Instead of erasing that warmth, I prefer to let off-camera flash weave quietly into the existing light.
+When photographing a wedding banquet, the ambient glow - whether from candlelight, chandeliers, or dim architectural fixtures - is an inseparable part of the memory. Instead of erasing that warmth, I prefer to let off-camera flash weave quietly into the existing light.
 
 ![Sculpted light and shadow](/images/uploads/journal/2026-10-19-reception-flash/IMG_20261122_064550_904.jpg "Preserving dimensionality without harsh flash signatures")
 
