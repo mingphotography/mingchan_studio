@@ -2,7 +2,7 @@
 title: "Love ’Round the World | Featured in Hong Kong Tatler Weddings"
 date: 2026-11-12T20:00:00.000Z
 thumbnail: "/images/uploads/journal/2026-11-12-hong-kong-tatler-weddings/IMG_20261210_111033_873.jpeg"
-snippet: "Reflecting on an unforgettable two-day celebration for Natasha Li and Daniel Browne—from sacred vows to midnight festivities, chronicled in Hong Kong Tatler Weddings."
+snippet: "Reflecting on an unforgettable two-day celebration for Natasha Li and Daniel Browne - from sacred vows to midnight festivities, chronicled in Hong Kong Tatler Weddings."
 location: "Hong Kong"
 project_type: "Wedding Day"
 ---
