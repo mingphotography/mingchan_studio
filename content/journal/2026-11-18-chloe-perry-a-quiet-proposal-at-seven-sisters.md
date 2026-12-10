@@ -24,7 +24,7 @@ For this proposal, we chose to remain quietly in the background at a discreet di
 
 By giving Chloe & Perry the space to fully immerse themselves in the tension, surprise, and joy of the moment, we ensured their experience remained entirely undisturbed. To us, the process and genuine feelings always come first.
 
-When distance is maintained, emotion comes through with absolute honesty—the unscripted smiles, the tightly held hands, and the quiet relief after saying "Yes." Every fleeting feeling captured naturally in light and shadow.
+When distance is maintained, emotion comes through with absolute honesty - the unscripted smiles, the tightly held hands, and the quiet relief after saying "Yes." Every fleeting feeling captured naturally in light and shadow.
 
 ![Chloe & Perry](/images/uploads/journal/2026-11-21-sevensisters/853433659_1746067650208192_605617716943069320_n.jpg "A Quiet Proposal at Seven Sisters")
 
