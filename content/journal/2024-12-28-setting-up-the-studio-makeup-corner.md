@@ -4,7 +4,7 @@ date: 2024-12-28T20:00:00.000Z
 thumbnail: "/images/uploads/journal/2024-12-28-setting-up-the-studio-makeup-corner/IMG_20261123_043714_733.jpg"
 snippet: "Building a reliable makeup station is one of the first priorities in a new studio. A dimmable, multi-temperature LED mirror solves lighting accuracy and portability in one step."
 location: "UK"
-project_type: "Studio Notes"
+project_type: "Commercial"
 ---
 
 Setting up a dedicated makeup corner is one of the most important tasks when building a new studio. Accurate skin tones start at the vanity chair long before a subject steps in front of the main lights.

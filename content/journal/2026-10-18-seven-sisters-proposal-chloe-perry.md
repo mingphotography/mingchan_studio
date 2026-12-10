@@ -4,7 +4,7 @@ date: 2026-10-18T20:00:00.000Z
 thumbnail: "/images/uploads/journal/2026-10-18-seven-sisters-proposal-chloe-perry/IMG_20261211_021937_780.jpeg"
 snippet: "Photographed quietly from a distance along the chalk cliffs of Seven Sisters, giving Chloe and Perry uninterrupted space to live the moment before capturing their pure joy."
 location: "Seven Sisters, UK"
-project_type: "Proposal"
+project_type: "Pre-Wedding"
 ---
 
 For Chloe and Perry's proposal along the dramatic chalk cliffs of Seven Sisters, our first priority was simple: step back and let the moment belong entirely to them.

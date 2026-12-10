@@ -1,7 +1,7 @@
 ---
 title: "The Invisible Flash | Sculpting the Beauty of Evening Celebrations"
 date: 2026-10-19
-project_type: "Wedding"
+project_type: "Wedding Day"
 location: "Hong Kong"
 thumbnail: /images/uploads/journal/2026-10-19-reception-flash/IMG_20261122_064544_820.jpg
 snippet: "Rather than overpowering the warmth of an evening reception, artificial light should blend seamlessly into the room - preserving atmosphere, depth, and unscripted emotion."
@@ -23,6 +23,6 @@ When photographing a wedding banquet, the ambient glow - whether from candleligh
 
 ![Sculpted light and shadow](/images/uploads/journal/2026-10-19-reception-flash/IMG_20261122_064550_904.jpg "Preserving dimensionality without harsh flash signatures")
 
-By feathering the light and respecting the shadows, the frame retains the genuine mood of the night while giving the subjects natural dimensionality and tonal richness - never announcing the presence of a strobe.
+By feathering the light and respecting the shadows, the frame retains the genuine mood of the night while giving the subjects natural dimensionality and tonal richness-never announcing the presence of a strobe.
 
 ![Evening celebration frame](/images/uploads/journal/2026-10-19-reception-flash/IMG_20261122_064553_301.jpg "Unscripted moments held in soft, directional light")
