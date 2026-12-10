@@ -1,12 +1,12 @@
 ---
-title: Chloe & Perry | A Quiet Proposal at Seven Sisters
+title: "Chloe & Perry | A Quiet Proposal at Seven Sisters"
 date: 2026-11-19T03:16:00.000+08:00
 thumbnail: /images/uploads/journal/2026-11-21-sevensisters/854118421_1746067600208197_1563608004590367540_n.jpg
-snippet: When the landscape is grand enough, photography steps back. Documenting
-  a private moment of love with distance, stillness, and precision.
-location: Seven Sisters, UK
-project_type: Pre-Wedding
-tag_hkppa: true
+snippet: "When the landscape is grand enough, photography steps back. Documenting
+  a private moment of love with distance, stillness, and precision."
+location: "Seven Sisters, UK"
+project_type: "Pre-Wedding"
+tag_hkppa: false
 tag_rosewood: false
 ---
 ![Chloe & Perry](/images/uploads/journal/2026-11-21-sevensisters/788439034_1703047231176901_5300623293601788190_n.jpg "A Quiet Proposal at Seven Sisters")
